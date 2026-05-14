@@ -13,3 +13,4 @@ Contraintes :
 - angle concret
 - pas de phrases génériques
 - apporter un vrai point de vue
+- éviter les clichés LinkedIn
